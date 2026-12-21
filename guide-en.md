@@ -1,6 +1,6 @@
 # Zeni Bot for WhatsApp groups
 
-Zeni Bot helps Spanish-speaking groups moderate repeated messages and links, make stickers and play games. The website and bot commands are in Spanish. This guide explains the labels you’ll see.
+Zeni Bot helps Spanish-speaking groups moderate repeated messages and links, make stickers and play games. The dashboard and bot commands are in Spanish. Visit the [English homepage](https://notzeni.com/en) for a feature and plan overview. This guide explains the labels you’ll see.
 
 Zeni Bot is an independent project using Baileys, an unofficial integration. WhatsApp may restrict your account. Review the privacy notice and tell group members before enabling features that process their messages.
 
