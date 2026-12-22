@@ -16,3 +16,15 @@ Zeni Bot is an independent project using Baileys, an unofficial integration. Wha
 Explain the rules to your group and test allowed links before enabling automatic removals. The bot needs group administrator permissions to delete messages or remove participants.
 
 [Watch the Spanish walkthrough](https://notzeni.com/comandos-autorizargrupo) · [Compare plans](https://notzeni.com/planes) · [Contact support](mailto:soporte@notzeni.com)
+
+## Allow homework links while filtering group invitations
+
+Start in a test group. Tell members which links are welcome and who can help if the bot removes a legitimate post.
+
+> Welcome! Please include the subject when sharing homework. Ask an admin before posting other group invites. If a homework link disappears, message us privately.
+
+1. Read the [link filter guide in Spanish](https://notzeni.com/bot-antilink-whatsapp). In your test group, use `/antilink bloquear whatsapp delete`, then immediately enter `/antilink prueba 30m`. Wait for confirmation before posting links.
+2. Ask a non-admin to share a sample document and a test group invite. Only the invite should match this rule. If both match, check for other active filters.
+3. The deletion rule resumes after 30 minutes. Check the results before enabling it in the class group.
+
+For other use cases, see [WhatsApp group AI examples in Spanish](https://notzeni.com/bot-para-whatsapp-con-ia).
